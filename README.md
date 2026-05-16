@@ -16,6 +16,8 @@
 - db4o
 
 ### Group Members
-- Member 1
-- Member 2
-- Member 3"# SBDL-UTS-DB4O-Project" 
+- Ghefari Marva Raka Putra
+- Muhammad Rio Darmawan
+- Muhammad Rafli Pradana
+
+# SBDL-UTS-DB4O-Project
